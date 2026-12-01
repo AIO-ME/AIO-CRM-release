@@ -1,15 +1,15 @@
 {
-  "version": "1.2.7",
-  "notes": "CRM AIO v1.2.7 - Mise à jour",
-  "pub_date": "2026-11-26T21:00:00Z",
+  "version": "1.2.8",
+  "notes": "CRM AIO v1.2.8 - Mise à jour",
+  "pub_date": "2026-12-01T21:00:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOVowMUdGTWdyS1BtY2pZakcxT0N1L1NDczM5THZ0UERPYjNoMVJ5ZzA0QnpUT1dBYytWUldyL2F5MWd4MGlHaHJnZWhMQVEvVFVkN0YrZEJRSlRnRUdvTHVIYTdJYlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzE0Mjk2CWZpbGU6Q1JNX0FJT18xLjIuN19hYXJjaDY0LmFwcC50YXIuZ3oKcDZtS1RsbnVLVldNYlVXaitsOTEyOXdDd2QwdXFaRmFKMXBQbG15RXBTZ2FqZGQwWHBlVGcrNiszWlVGaUE4ejZycGNvVi8vM0k0UmFjUmxDZ2piREE9PQo=",
-      "url": "https://github.com/AIO-ME/AIO-CRM-release/releases/download/v1.2.7/CRM_AIO_1.2.7_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOVowMUdGTWdyS05qTjJ6OGFKM1pBSXRqTlhvN3hKMU5VQStIbXFBaVpENHZQL1NLNnI0dGRvWlVxZTlrcTJ1QUJPTlhvTUpHZnRQNW0wSzg3cytkY0ozVEFJUGx2M0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM0OTg0CWZpbGU6Q1JNX0FJT18xLjIuOF9hYXJjaDY0LmFwcC50YXIuZ3oKbzF1YTlCWFgwczJZN2QzcFZVTjM4eWJUSTZvQnEvdm5hVkZobE9Pa3JOWVFBaUV1dk1PTXJsQy90WWpsMHBINFdOb2lUU1Z3Uy9abzRMUnVIUFhNQ2c9PQo=",
+      "url": "https://github.com/AIO-ME/AIO-CRM-release/releases/download/v1.2.8/CRM_AIO_1.2.8_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOVowMUdGTWdyS0ZHQmhyL204N0VPa1lzWXhvZVdnVHgzTGxmUlJuQzRQTTNzUWtCZGd2dURKckF2ZWlwajEzWUtGYk1odnlWSm02L2JGT2N3dDlDOVBWemFzUE9BbFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzE1MjM0CWZpbGU6Q1JNX0FJT18xLjIuN194NjQuYXBwLnRhci5negpNOWN4UExBMGxXeS9vamdwSEZHaFU2YW1PVTRCMGFxYU9OSlZXUmUxYTFXV0g3N1ozdk9CTHdQZmlONm9JaDhRY3pLVkVRTXhGYTdBS1UrOXJ3bmxEUT09Cg==",
-      "url": "https://github.com/AIO-ME/AIO-CRM-release/releases/download/v1.2.7/CRM_AIO_1.2.7_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOVowMUdGTWdyS0dBVEpBbm1qQTE0RE1XWmI1UjFJNGVkcGtCREVLSzVJYnZCa0RmZ05tK29ZbzRIcFBEUXhIc0NjQWdpc0FyYXMzOVJGM1hSNWU2WWx6QnZnaGVrbVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM1NTcyCWZpbGU6Q1JNX0FJT18xLjIuOF94NjQuYXBwLnRhci5negoxK0pmblZEZGZSV0tubGRFQmFvbS9KUVY3NW4xWDdzQWpraTQ2U0RQVDlKOXBjMWxvREdpbUVCeExNRk9Tc2tPK0FPOWRja3pjdmZzRE1UMVhPTGtCdz09Cg==",
+      "url": "https://github.com/AIO-ME/AIO-CRM-release/releases/download/v1.2.8/CRM_AIO_1.2.8_x64.app.tar.gz"
     }
   }
 }
